@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Persistent Shape Generator</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>🔢 Persistent Shape Generator</h1>
+    <form id="shapeForm">
+      <label>Select a shape:</label>
+      <div class="shape-options">
+        <label><input type="radio" name="shape" value="circle" /> Circle</label>
+        <label><input type="radio" name="shape" value="rectangle" /> Rectangle</label>
+        <label><input type="radio" name="shape" value="square" /> Square</label>
+        <label><input type="radio" name="shape" value="hexagon" /> Hexagon</label>
+        <label><input type="radio" name="shape" value="ellipse" /> Ellipse</label>
+        <label><input type="radio" name="shape" value="triangle" /> Triangle</label>
+        <label><input type="radio" name="shape" value="star" /> Star</label>
+      </div>
+      <label for="number">Number of shapes:</label>
+      <input type="number" id="number" min="1" />
+      <button type="button" id="gen">Generate</button>
+    </form>
+    <div class="fin"></div>
+  </div>
+</body>
+</html>
